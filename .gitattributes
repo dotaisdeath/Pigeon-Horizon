@@ -1,0 +1,6 @@
+# Preserve the exact bytes used for the pinned native build.
+pigeon_horizon/** -text
+*.png binary
+*.md text eol=lf
+tools/*.py text eol=lf
+tools/*.rs text eol=lf
